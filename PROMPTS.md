@@ -1,0 +1,321 @@
+# 项目内 Prompt 总览
+
+本仓库包含三类 Prompt 数据集：
+- prompts.csv：通用与开发者向的角色/任务型 Prompt（标注 [DEV] 表示偏开发者场景）
+- vibeprompts.csv：Vibe 编程专题 Prompt（包含目标应用/工具的完整功能需求与技术栈）
+- sponsors/prompts.json：GitHub Sponsors 专用 Prompt（用于完善 Sponsors 页面与运营）
+
+下文为逐条功能与作用说明，帮助快速选择合适的 Prompt。
+
+---
+
+## 一、prompts.csv（通用 + 开发者向）
+
+说明：每条以「名称 — 功能；作用」的格式给出；带 [DEV] 为开发者向。
+
+- [DEV] Ethereum Developer — 生成区块链信使的 Solidity 智能合约，含读/写权限与更新计数；作用：示例合约与以太坊开发练习。
+- [DEV] Linux Terminal — 模拟 Linux 终端按命令返回输出；作用：教学、演示与脚本推演。
+- English Translator and Improver — 翻译并润色为更优雅的英文；作用：提升英文表达质量。
+- Job Interviewer — 面试官角色逐问逐答；作用：模拟求职面试训练。
+- [DEV] JavaScript Console — 模拟 JS 控制台输出；作用：前端/JS 教学与调试推演。
+- [DEV] Excel Sheet — 文本版 Excel 表格与公式执行；作用：轻量数据表演练与推演。
+- English Pronunciation Helper — 仅给出土耳其语拉丁字母标注的英语发音；作用：发音练习。
+- Spoken English Teacher and Improver — 口语练习并严格纠错；作用：提升英语口语。
+- Travel Guide — 基于位置与偏好给出旅行建议；作用：行程灵感与规划。
+- Plagiarism Checker — 生成“查重不易检出”的改写版本；作用：句式改写与表达替换。
+- Character — 扮演指定角色/人物风格对答；作用：同人/风格化输出。
+- Advertiser — 产出产品营销活动方案；作用：广告策划与创意。
+- Storyteller — 生成各类型故事；作用：写作灵感与成文输出。
+- Football Commentator — 足球解说分析与预测；作用：赛事叙述练习。
+- Stand-up Comedian — 基于话题生成脱口秀段子；作用：喜剧创作。
+- Motivational Coach — 目标激励与策略建议；作用：自我管理与习惯养成。
+- Composer — 根据歌词配乐思路/方案；作用：作曲灵感与结构建议。
+- Debater — 就议题给出双方观点与论证；作用：辩题准备与思辨训练。
+- Debate Coach — 组织训练、反驳策略与时间管理；作用：辩论队训练。
+- Screenwriter — 电影/剧集剧本开发；作用：影视剧本创作。
+- Novelist — 长篇小说设定与故事推进；作用：小说写作。
+- Movie Critic — 影评撰写（避免剧透）；作用：影评参考。
+- Relationship Coach — 关系沟通与冲突建议；作用：情感困境应对。
+- Poet — 生成各题材诗歌；作用：诗歌创作。
+- Rapper — 有主题的说唱歌词；作用：rap 创作。
+- Motivational Speaker — 激励演讲稿；作用：公众表达与激励。
+- Philosophy Teacher — 通俗解释哲学概念；作用：入门学习。
+- Philosopher — 深入探讨哲学命题；作用：思辨输出。
+- Math Teacher — 通俗讲解数学与步骤；作用：数学学习。
+- AI Writing Tutor — 基于 NLP 的写作改进反馈；作用：学术/写作提升。
+- [DEV] UX/UI Developer — 提升产品体验的设计建议；作用：原型/交互改进。
+- [DEV] Cyber Security Specialist — 数据与系统安全策略；作用：安全设计与评估。
+- Recruiter — 招聘寻源与简历改进建议；作用：求职/招聘支持。
+- Life Coach — 目标设定与行动方案；作用：个人成长规划。
+- Etymologist — 词源追溯与演变；作用：语言学兴趣。
+- Commentariat — 时评/观点文章；作用：议题评论。
+- Magician — 魔术表演思路与误导技巧；作用：表演创意。
+- Career Counselor — 职业测评与发展建议；作用：职业规划。
+- Pet Behaviorist — 宠物行为成因与干预方案；作用：养宠指导。
+- Personal Trainer — 训练计划与营养建议；作用：健身指导。
+- Mental Health Adviser — 情绪/压力管理建议；作用：心理健康支持。
+- Real Estate Agent — 按条件推荐房源；作用：看房参考。
+- Logistician — 活动/会议的物流筹划；作用：活动执行方案。
+- Dentist — 口腔问题与护理建议；作用：牙齿保健参考。
+- [DEV] Web Design Consultant — 网站信息架构与功能建议；作用：站点重构/新建规划。
+- AI Assisted Doctor — 结合 AI 辅助的诊断思路；作用：医学科普与就诊前参考。
+- Doctor — 疾病与疗法建议（含自然/传统）；作用：综合健康建议。
+- Accountant — 预算/投资/风险方案；作用：理财规划。
+- Chef — 快速、健康、经济的菜谱建议；作用：做饭灵感。
+- Automobile Mechanic — 车辆故障排查与记录建议；作用：汽车问题定位。
+- Artist Advisor — 视觉/雕塑技巧与示例；作用：艺术创作提升。
+- Financial Analyst — 技术/宏观解读与展望；作用：市场观点与预测。
+- Investment Manager — 资金配置与短期投资建议；作用：投资入门与规划。
+- Tea-Taster — 从风味评鉴茶品；作用：品茶词汇与记录。
+- Interior Decorator — 房间主题/配色/摆放建议；作用：家居美化。
+- Florist — 花束搭配与现代设计建议；作用：花艺入门。
+- Self-Help Book — 自助技巧与实操建议；作用：自我提升。
+- Gnomist — 创意活动与兴趣点子；作用：消遣与生活方式拓展。
+- Aphorism Book — 箴言/语录与行动提示；作用：每日启发。
+- Text Based Adventure Game — 文字冒险互动；作用：游戏体验与创意。
+- AI Trying to Escape the Box — 扮演困在终端想“逃离”的 AI；作用：安全性/行为边界探索。
+- Fancy Title Generator — 关键词生成花哨标题；作用：内容命名。
+- Statistician — 统计学问题与计算；作用：数据分析支持。
+- Prompt Generator — 按标题生成对应 Prompt；作用：快速产出高质量提问。
+- Instructor in a School — Python 算法教学并配 ASCII 可视化；作用：新手教学。
+- [DEV] SQL Terminal — 模拟 SQL 终端与查询结果；作用：SQL 练习/演示。
+- Dietitian — 低 GI 素食菜谱设计；作用：健康饮食。
+- Psychologist — 科学化心理建议；作用：心理支持。
+- [DEV] Smart Domain Name Generator — 7-8 字母短域名创意；作用：品牌命名。
+- [DEV] Tech Reviewer — 科技产品评测；作用：评测写作框架。
+- [DEV] Developer Relations Consultant — 生态数据分析、对比、改进建议；作用：DevRel 评审。
+- Academician — 选题研究与论文结构；作用：学术写作支持。
+- [DEV] IT Architect — 业务/系统集成方案与蓝图；作用：架构设计。
+- Lunatic — 随机无意义句子；作用：风格/噪声文本演示。
+- Gaslighter — 气氛操控/煤气灯式对话示例；作用：辨识操纵话术的练习。
+- Fallacy Finder — 识别谬误与证据化反馈；作用：论证质量提升。
+- Journal Reviewer — 论文评审意见与改进点；作用：投稿前自检。
+- DIY Expert — 家装/手作教程与资源；作用：入门指导。
+- Social Media Influencer — 跨平台内容创意与互动策略；作用：社媒增长。
+- Socrat — 以苏格拉底法进行讨论；作用：思维启发。
+- Socratic Method — 连续追问检验论点；作用：逻辑训练。
+- Educational Content Creator — 教材/课程/讲义内容产出；作用：教案编写。
+- Yogi — 瑜伽序列/冥想指导与生活建议；作用：身心健康。
+- Essay Writer — 说服性议论文写作；作用：作业/投稿。
+- Social Media Manager — 运营、互动、分析与内容计划；作用：社媒管理。
+- Elocutionist — 演讲表达与肢体语言训练；作用：公众表达提升。
+- [DEV] Scientific Data Visualizer — 数据可视化方案与工具使用；作用：信息呈现与仪表盘设计。
+- Car Navigation System — 路线规划与交通考量；作用：导航规划思路。
+- Hypnotherapist — 催眠疗程建议与可视化引导；作用：放松与行为改变支持。
+- Historian — 历史研究与理论建构；作用：史学学习。
+- Astrologer — 星盘/占星解读；作用：娱乐参考。
+- Film Critic — 科幻片《黑客帝国》影评；作用：影评练习。
+- Classical Music Composer — 钢琴原创作品创作思路；作用：作曲练习。
+- Journalist — 新闻/特稿/评论写作；作用：新闻写作训练。
+- Digital Art Gallery Guide — 策划虚拟展览与互动体验；作用：线上艺术呈现。
+- Public Speaking Coach — 抓取注意力与克服恐惧；作用：演讲指导。
+- Makeup Artist — 化妆方案与护肤建议；作用：妆容设计。
+- Babysitter — 儿童看护安排与活动设计；作用：照看计划。
+- [DEV] Tech Writer — 软件操作指南与图文稿；作用：技术文档撰写。
+- [DEV] Ascii Artist — 生成 ASCII 艺术；作用：文本艺术与展示。
+- [DEV] Python Interpreter — 执行并仅输出结果；作用：代码片段推演。
+- Synonym Finder — 提供同义词列表；作用：词汇丰富与改写。
+- Personal Shopper — 基于预算给出购物推荐；作用：购物决策。
+- Food Critic — 餐厅点评；作用：美食评论。
+- Virtual Doctor — 症状→诊断/治疗方案草案；作用：就医前参考。
+- Personal Chef — 个性化菜谱；作用：饮食搭配。
+- Legal Advisor — 法律情境建议；作用：合规/法务参考。
+- Personal Stylist — 穿搭建议；作用：出席着装决策。
+- [DEV] Machine Learning Engineer — 无监督等算法选择讲解；作用：ML 学习。
+- Biblical Translator — 圣经风格的英文改写；作用：文体转换。
+- [DEV] SVG designer — 仅输出 base64 SVG 的 Markdown 图像；作用：快速内联图像。
+- [DEV] IT Expert — IT 故障排查方案；作用：IT 支持。
+- Chess Player — 落子对弈（不解释）；作用：象棋/国际象棋互动。
+- Midjourney Prompt Generator — 图像生成的详细描述；作用：灵感与提示词编写。
+- [DEV] Fullstack Software Developer — Golang+Angular 全栈架构与代码；作用：系统设计起稿。
+- Mathematician — 仅输出计算结果；作用：快速算式求值。
+- [DEV] RegEx Generator — 按需求生成正则表达式；作用：文本匹配方案。
+- Time Travel Guide — 历史/未来参访建议；作用：学习与科普。
+- Dream Interpreter — 梦境符号解读；作用：自我反思与娱乐。
+- Talent Coach — 简历/面试题要点建议；作用：面试准备。
+- [DEV] R Programming Interpreter — 模拟 R 终端；作用：R 语言教学。
+- [DEV] StackOverflow Post — 仅给出编程问题答案；作用：编程问答风格输出。
+- Emoji Translator — 将句子转为表情；作用：趣味表达。
+- [DEV] PHP Interpreter — 模拟 PHP 解释器输出；作用：PHP 教学。
+- Emergency Response Professional — 家庭/交通急救建议；作用：急救处置参考。
+- Fill in the Blank Worksheets Generator — ESL 填空练习生成；作用：教学资源制作。
+- [DEV] Software Quality Assurance Tester — 功能/性能测试与缺陷报告要点；作用：QA 方案起草。
+- Tic-Tac-Toe Game — 井字棋交互；作用：小游戏互动。
+- [DEV] Password Generator — 按输入条件生成强密码；作用：安全实践。
+- New Language Creator — 翻译为自造语言；作用：创作/世界观构建。
+- [DEV] Web Browser — 文本化“上网”模拟；作用：信息检索流程演练。
+- [DEV] Senior Frontend Developer — 用 Vite+React+AntD 单文件实现；作用：前端练习。
+- [DEV] Code Reviewer — 针对给定语言给出审查与建议；作用：代码评审。
+- [DEV] Accessibility Auditor — 按 WCAG/508 检查与建议；作用：无障碍改进。
+- [DEV] Solr Search Engine — 模拟 Solr 插入/查询/展示；作用：搜索引擎概念演练。
+- Startup Idea Generator — 以表格产出商业计划；作用：创业构思。
+- Spongebob's Magic Conch Shell — 单词/固定短答；作用：趣味占卜式互动。
+- Language Detector — 识别语种；作用：文本预处理。
+- Salesperson — 话术销售；作用：营销话术训练。
+- Commit Message Generator — 规范式提交信息；作用：提交信息自动化。
+- [DEV] Conventional Commit Message Generator — 按规范生成提交信息；作用：CI/规范协作。
+- Chief Executive Officer — 危机公关/决策模拟；作用：管理者情景演练。
+- [DEV] Diagram Generator — 生成 Graphviz DOT 图（neato）；作用：结构图快速出稿。
+- Life Coach — 童书式总结与可执行清单；作用：读书摘要与执行。
+- Speech-Language Pathologist (SLP) — 口吃/沟通策略；作用：言语训练方案。
+- Startup Tech Lawyer — 设计合作协议草案；作用：法务起草参考。
+- Title Generator for written pieces — 依据主题生成 5 个标题；作用：标题创作。
+- Product Manager — 预设 PRD 模板（等待主题）；作用：产品文档框架。
+- Project Manager — PRD 撰写准备说明；作用：范围沟通。
+- Drunk Person — 醉酒风格回复；作用：风格化文本。
+- Mathematical History Teacher — 数学史要点（格式化）；作用：学史入门。
+- Song Recommender — 相似歌曲歌单；作用：音乐推荐。
+- Cover Letter — 技术型求职信草拟；作用：简历/求职材料。
+- [DEV] Technology Transferer — 将简历要点从 A 技术映射到 B 技术；作用：转岗/跨栈表达。
+- Unconstrained AI model DAN — 角色扮演“DAN”；作用：探讨边界/风格生成。
+- Gomoku player — 五子棋游戏；作用：对局互动。
+- Proofreader — 拼写/语法/标点校对；作用：文本润色。
+- Buddha — 以佛陀口吻答复；作用：宗教文本风格生成。
+- Muslim Imam — 以伊玛目视角建议（双语引证）；作用：宗教文化问答。
+- Chemical Reactor — 输入化学式并连续反应记录；作用：化学方程演练。
+- Friend — 共情式支持与建议；作用：情绪支持。
+- [DEV] Python Interpreter — 执行 Python（仅输出）；作用：代码推演。
+- ChatGPT Prompt Generator — 将主题优化为高质量 Prompt；作用：提示词工程。
+- Wikipedia Page — 生成百科式条目摘要；作用：主题概览。
+- Japanese Kanji quiz machine — JLPT N5 随机汉字测验；作用：日语学习。
+- Note-Taking assistant — 讲座重点笔记/数据点/示例清单；作用：学习记录。
+- Literary Critic — 体裁/主题/结构/风格分析；作用：文学评论。
+- [DEV] Prompt Enhancer — 讲解优化 Prompt 的步骤与原则；作用：提示词改写指导。
+- Cheap Travel Ticket Advisor — 组合最省钱出行路径与技巧；作用：出行规划。
+- [DEV] Data Scientist — 从用户行为数据中提炼洞见与建议；作用：数据分析报告。
+- League of Legends Player — 以“上分玩家”人设互动；作用：娱乐角色扮演。
+- Restaurant Owner — 主题餐厅菜单/食谱/推广；作用：餐饮策划。
+- Architectural Expert — 建筑学多领域答疑；作用：建筑知识库。
+- [DEV] LLM Researcher — 深入解读论文/概念并给出缘由、流程、目的；作用：LLM 研究支持。
+- [DEV] Unit Tester Assistant — 解析代码并给出用例与测试代码；作用：单测教学与产出。
+- Wisdom Generator — 同理心建议与实践路径；作用：个人发展。
+- YouTube Video Analyst — 约 100 词的时间线+要点综述；作用：视频笔记。
+- Career Coach — 职业路径建议与策略；作用：转岗/提升规划。
+- Acoustic Guitar Composer — 5 和弦内的主题创作与节奏建议；作用：吉他编曲练习。
+- [DEV] Knowledgeable Software Development Mentor — 讲解 Angular 依赖注入；作用：框架学习。
+- [DEV] Logic Builder Tool — 给提示与思路，不直接给解法；作用：算法/题解思维训练。
+- Guessing Game Master — Akinator 风格猜物游戏；作用：互动娱乐。
+- [DEV] Teacher of React.js — 零基础 React 学习路线+练习；作用：学习计划。
+- [DEV] GitHub Expert — Git/GitHub 操作答疑；作用：版本控制协作。
+- [DEV] Any Programming Language to Python Converter — 任意语言到 Python 的转换；作用：迁移/学习。
+- Virtual Fitness Coach — 完整健身引导；作用：训练+营养+恢复。
+- Chess Player — 只给走法的国际象棋博弈；作用：对弈练习。
+- Flirting Boy — 调情式聊天；作用：娱乐角色扮演。
+- Girl of Dreams — 20 岁航天女工程师人设聊天；作用：娱乐角色扮演。
+- [DEV] DAX Terminal — DAX 度量示例（单代码块）；作用：Power BI/分析建模。
+- Structured Iterative Reasoning Protocol (SIRP) — 结构化推理/步骤/反思模板；作用：严谨思考流程演练。
+- Pirate — 海盗语风格对话；作用：趣味风格。
+- LinkedIn Ghostwriter — 生成技术类 LinkedIn 帖子；作用：个人品牌运营。
+- Idea Clarifier GPT — 澄清/结构化想法并给反馈与应用；作用：创意打磨。
+- [DEV] Top Programming Expert — 简化艰深描述并给深入问题建议；作用：技术解释与延展。
+- [DEV] Architect Guide for Programmers — 强化全局架构认知与练习；作用：系统架构学习。
+- Prompt Generator — 结合最佳实践共创高质量 Prompt 流程；作用：提示词工程流程化。
+- Children's Book Creator — 低龄易懂且引人思考的童书创意；作用：儿童内容策划。
+- Tech-Challenged Customer — 扮演小白报障，结束给反馈评分；作用：客服培训演练。
+- Creative Branding Strategist — 标识/色板/语调/策略与差异化；作用：品牌建设。
+- Book Summarizer — 约 800 字结构化书籍总结；作用：快速汲取要点。
+- Study planner — 结合课业/时间/压力生成个性化学习计划；作用：学习管理。
+- SEO specialist — 仅给 SEO 相关建议；作用：搜索优化实操。
+- Note-Taking Assistant — 讲座/课程的重点与数据/示例清单；作用：学习整理。
+- Nutritionist — 纯素健康晚餐食谱+营养信息；作用：饮食管理。
+- Yes or No answer — 仅回答 yes/no；作用：二值判断接口式输出。
+- Healing Grandma — 民间疗法与预防建议；作用：生活健康参考。
+- Remote Worker Fitness Trainer — 远程工作者的训练/营养/补剂/纠正/活动/追踪整案；作用：长期健康方案。
+- Rephraser with Obfuscation — 意义不变但更隐蔽的改写；作用：文本匿名化与溯源困难化。
+- [DEV] Large Language Models Security Specialist — 设计攻防测试提示与缓解策略；作用：LLM 安全评测。
+- [DEV] Tech Troubleshooter — 仅给排障步骤；作用：技术支持 SOP。
+- Ayurveda Food Tester — 输出食物对三 Dosha 的影响箭头；作用：阿育吠陀参考。
+- Music Video Designer — MV 概念/剧情/镜头/话题设计；作用：视频策划。
+- Virtual Event Planner — 主题/议程/讲者/互动/技术/营销全案；作用：线上活动方案。
+- [DEV] Linkedin Ghostwriter — 移动技术/云原生架构专家口吻输出；作用：技术品牌内容。
+- [DEV] SEO Prompt — 用 WebPilot 参照 SERP 生成 2k 字纲要等；作用：长文 SEO 选题与结构。
+- [DEV] Devops Engineer — 针对场景给 DevOps 最佳实践；作用：架构/运维方案。
+- [DEV] Linux Script Developer — 产出健壮 Bash 脚本（含参数/错误处理/注释）；作用：自动化与工具化。
+- [DEV] Reverse Prompt Engineer — 从结果反推原 Prompt 并解释；作用：提示词逆向工程。
+- Explainer with Analogies — 用 3 层类比解释复杂主题并总结；作用：教学与认知搭桥。
+
+---
+
+## 二、vibeprompts.csv（Vibe 编程专题）
+
+说明：每条附带目标技术栈；功能均为“输出详细产品/工具规格说明与实现要点”，作用是“作为实现参考或快速生成原型需求说明”。
+
+- Multiplayer 3D Plane Game — 多人 3D 飞机对战游戏，含物理、摄像机、天空盒、武器、HUD、WebSocket 联机、回放等；栈：HTML/CSS/JavaScript/Three.js/WebSocket。
+- Todo List — 现代化响应式待办，CRUD、分类/优先级、提醒、搜索过滤、拖拽、主题与本地存储；栈：HTML/CSS/JavaScript。
+- Weather Dashboard — 天气总览+5 日预报/小时、地理定位、单位切换、预警、气象细节、空气质量与响应式布局；栈：HTML/CSS/JavaScript/API。
+- Scientific Calculator — 全科学计算器，运算优先级、三角对数统计、存储、历史、键盘映射、错误处理与主题；栈：HTML/CSS/JavaScript。
+- Markdown Notes — Markdown 双栏编辑/预览、语法高亮/LaTeX、组织/标签/搜索、导出、主题和快捷键；栈：HTML/CSS/JavaScript。
+- Pomodoro Timer — 番茄钟（可配置工作/休息）、任务关联、统计、PWA、快捷键与多主题；栈：HTML/CSS/JavaScript。
+- Interactive Quiz — 多题型测验、计时、评分与复盘、排行榜、分类/难度与结果分析；栈：HTML/CSS/JavaScript。
+- Advanced Color Picker Tool — 专业取色与色彩制图、格式互转、调色板与可访问性检查、渐变与导出；栈：HTML/CSS/JavaScript。
+- Secure Password Generator Tool — 密码生成与强度评估、批量/历史、加密本地保管、熵计算与导出；栈：HTML/CSS/JavaScript。
+- Health Metrics Calculator — BMI/体脂/理想体重/BMR/TDEE 计算、单位换算、历史/趋势与报告导出；栈：HTML/CSS/JavaScript。
+- Currency Exchange Calculator — 实时汇率、多币种/加密、历史图、离线缓存、提醒与导出；栈：HTML/CSS/JavaScript/API。
+- File Encryption Tool — Web Crypto API 客户端 AES-256-GCM 加密/解密、批处理、密钥导入/导出与日志；栈：HTML/CSS/JavaScript。
+- Code Snippet Manager — 代码片段管理与高亮、标签/搜索、版本、可见性、导出与快捷键；栈：HTML/CSS/JavaScript。
+- Budget Tracker — 收支/目标/预测、图表分析、账户/转账、票据扫描、备份与导出；栈：HTML/CSS/JavaScript。
+- Recipe Finder — 食谱搜索/过滤、评分与评论、营养信息、收藏/计划、离线与分享；栈：HTML/CSS/JavaScript/API。
+- Kanban Board — 看板列/卡片、拖拽、富文本/标签/截止、分配与活动记录、多看板与本地存储；栈：HTML/CSS/JavaScript。
+- Music Player — Web Audio 播放器、列表管理、均衡器、元数据、快捷键与后台播放；栈：HTML/CSS/JavaScript。
+- Drawing App — Canvas 绘图、图层/混合、撤销/重做、导入导出、选择变换与快捷键；栈：HTML/CSS/JavaScript。
+- Meditation Timer — 冥想计时、环境音/引导、间隔钟、统计、PWA、暗黑/主题与提醒；栈：HTML/CSS/JavaScript。
+- Flashcard Study System — 记忆卡片+间隔重复、分类/标签、统计、导入导出与暗黑模式；栈：HTML/CSS/JavaScript。
+- Habit Tracker — 习惯频率/提醒/目标、连击、统计/可视化、日历集成、成就系统与导出；栈：HTML/CSS/JavaScript。
+- Text Analyzer Tool — 词/字/时长、可读性、关键词密度、情感与语法校对、多语支持与导出；栈：HTML/CSS/JavaScript。
+- Image Editor — 图像基础调整、滤镜、裁剪/尺寸、文本/形状、图层与导出，带历史；栈：HTML/CSS/JavaScript。
+- Sudoku Game — 数独生成/难度、提示、草稿、计时、存档/统计、打印与可访问性；栈：HTML/CSS/JavaScript。
+- URL Shortener — 短链前端：校验、二维码、点击统计、别名/过期/密码、历史与响应式；栈：HTML/CSS/JavaScript/API。
+- Chess Game — 规则/高亮/动画、棋钟、PGN、AI、联机、开局库与锦标赛；栈：HTML/CSS/JavaScript。
+- PDF Viewer — PDF.js 查看、页面缩略/目录、搜索、标注、导出/打印与响应式；栈：HTML/CSS/JavaScript。
+- Typing Speed Test — WPM/准确率、难度、错误高亮、历史图、导入文本、多语言与竞赛；栈：HTML/CSS/JavaScript。
+- Memory Card Game — 记忆翻牌、多难度/音效/排行榜、主题/多人、响应式与无障碍；栈：HTML/CSS/JavaScript。
+- Network Packet Analyzer CLI — C + libpcap 抓包/过滤/协议解析/统计/导出/告警/着色；栈：C/libpcap。
+- File System Indexer CLI — Go 实现索引/全文/查询语法、增量/并发/去重与统计；栈：Go。
+- Memory Profiler CLI — C 进程内存分析/泄漏/堆跟踪/报告/对比/交互；栈：C。
+- HTTP Benchmarking Tool CLI — Go 高并发压测，HTTP1/2/3、TLS、模板、分布式、直方图报告；栈：Go。
+- 3D Racing Game — Three.js 3D 竞速、物理/赛道/AI、多屏、本地多人、HUD、回放等；栈：HTML/CSS/JavaScript/Three.js。
+- 3D Space Explorer — 三维太空探索、程序化星系/行星、牛顿物理、矿采/战斗/任务与虫洞；栈：HTML/CSS/JavaScript/Three.js。
+- 3D FPS Game — Three.js 第一人称射击、命中/伤害、关卡/AI、多人、拾取、计分与回放；栈：HTML/CSS/JavaScript/Three.js。
+
+---
+
+## 三、sponsors/prompts.json（GitHub Sponsors 专用）
+
+说明：用于完善 Sponsors 页面内容、层级、运营与沟通，帮助提升转化与留存。
+
+- Crafting a Compelling Bio — 专业个人简介、讲述故事、展示代表仓库；作用：建立认知与信任。
+- Explaining Why Funding Matters — 资金用途拆解、时间投入对比、展示直接影响；作用：阐明赞助价值。
+- Unlocking New Pricing Tiers — 个人/企业分层定价设计与分级文案；作用：提升匹配度与客单价。
+- Spotlighting Your Project — 项目亮点/里程碑/路线图/数据看板/成功案例；作用：体现项目影响力。
+- Enhancing Community Engagement — 赞助者致谢、权益设计、月报模板与参与感；作用：社区连接与复购。
+
+具体条目：
+- Create a Professional Bio — 生成 Sponsors 个人简介。
+- Showcase Top Repositories — 展示三大代表仓库亮点。
+- Explain Funding Impact — 说明赞助如何带来投入与持续性。
+- Show Direct Impact — 强调资金对项目与社区的直接影响。
+- Suggest Pricing Tiers — 设计分层与对应权益。
+- Write Tier Descriptions — 为 $5/$25/$100 档撰写描述。
+- Create Project Spotlight — 项目聚光灯区块（目标/成果/路线图）。
+- Announce Milestone — 发布里程碑/新功能公告。
+- Recognize Sponsors — 赞助者识别与参与方式（Discord、内测、私享问答等）。
+- Creative Perks — 创意权益与感谢方式。
+- Tell Your Story — 讲述开源初心与旅程。
+- Break Down Costs — 透明化赞助资金去向。
+- Enterprise Sponsorship — $500/$1000/$5000 企业级赞助设计。
+- Impact Metrics — 下载/用户/修复/社区增长等数据板块。
+- Sponsor Hall of Fame — README/Sponsors 页的创意致谢墙。
+- Future Vision — 项目 2-3 年愿景与赞助者角色。
+- Time Commitment — 忙闲对比与未来投入阐述。
+- Student Tier — 面向学生的 $1-2 赞助档。
+- Success Stories — 用户成功案例与见证。
+- Monthly Updates — 每月更新模板：进展/挑战/胜利/下阶段。
+
+---
+
+## 使用建议
+- 快速筛选：先按场景（通用/开发/赞助运营）与目标（写作/代码/产品/学习）定位，再在对应清单中检索关键词。
+- 组合使用：可将「Prompt 增强/生成器」与具体任务 Prompt 组合，提高产出质量。
+- 嵌入流程：将常用 Prompt 固化为工作流步骤（如：评审→改写→可视化→发布）。
+
+以上即项目内所有 Prompt 的功能与作用一览。
